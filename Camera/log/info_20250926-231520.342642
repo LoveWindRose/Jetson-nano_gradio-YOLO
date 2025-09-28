@@ -1,0 +1,4 @@
+Log file created at: 2025/09/26 23:15:20
+Running on machine: ubuntu
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I0926 23:15:20.674278 344537 DevbaseUsb2.cpp:2546] ResetUSB success

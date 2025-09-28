@@ -1,0 +1,4 @@
+Log file created at: 2025/09/27 03:44:57
+Running on machine: ubuntu
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+W0927 03:44:57.598783 764095 MVCameraBase.cpp:100] Device:(name:MV-SUA131GC#0 sn:041010620116)Lost
