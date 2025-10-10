@@ -95,7 +95,7 @@ class CameraYOLODetector:
                 # 【置信度功能修改】在推理时传入置信度参数
                 results = self.model(frame, conf=self.confidence, verbose=False)
                 
-                # 在这里计算FPS
+                # 在这里计算FPSy
                 self.frame_count += 1
                 if self.frame_count >= 10:
                     end_time = time.time()
